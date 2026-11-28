@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "problem": {
+    "id": 70,
+    "slug": "climbing-stairs",
+    "title": "Climbing Stairs",
+    "url": "https://leetcode.com/problems/climbing-stairs/",
+    "difficulty": "Easy"
+  },
+  "events": [
+    {
+      "id": "22a61501-381d-4dbc-ab2f-260a27c2f706",
+      "type": "submit",
+      "timestamp": "2026-11-28T18:00:05.197Z",
+      "language": "javascript",
+      "file": "solution.js",
+      "verdict": "wrong_answer",
+      "runtime": null,
+      "memory": null,
+      "testcases": {
+        "passed": 0,
+        "total": 45
+      },
+      "failure": {
+        "input": "2",
+        "expected": "2",
+        "actual": "undefined"
+      }
+    }
+  ]
+}
