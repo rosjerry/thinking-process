@@ -1,2 +1,2 @@
-# thinking-process
-Collection of LeetCode questions to ace the coding interview! - Created using [LeetHub-3.0](https://github.com/raphaelheinz/LeetHub-3.0)
+created leethub alternative which commits runs/submissions and manual checkpoints to repo on a specific branch
+model: fable 5.2
