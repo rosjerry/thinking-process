@@ -1,2 +1,1 @@
-created leethub alternative which commits runs/submissions and manual checkpoints to repo on a specific branch
-model: fable 5.2
+repo for tracking my leetcode progress via my vibecoded chrome extension
