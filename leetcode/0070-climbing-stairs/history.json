@@ -54,6 +54,19 @@
       "file": "solution.js",
       "trigger": "manual",
       "note": "save: one more commit"
+    },
+    {
+      "id": "bb11178a-cec9-4e51-90c4-8437419d1316",
+      "type": "run",
+      "timestamp": "2026-11-30T16:30:08.536Z",
+      "language": "cpp",
+      "file": "solution.cpp",
+      "verdict": "compile_error",
+      "runtime": null,
+      "memory": null,
+      "failure": {
+        "error": "Line 5: Char 5: error: non-void function does not return a value [-Werror,-Wreturn-type]\n    5 |     }\n      |     ^\n1 error generated."
+      }
     }
   ]
 }
