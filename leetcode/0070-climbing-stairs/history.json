@@ -67,6 +67,25 @@
       "failure": {
         "error": "Line 5: Char 5: error: non-void function does not return a value [-Werror,-Wreturn-type]\n    5 |     }\n      |     ^\n1 error generated."
       }
+    },
+    {
+      "id": "2199ed3d-fb38-4254-a6c8-c1c671fff5a4",
+      "type": "run",
+      "timestamp": "2026-11-30T16:30:55.015Z",
+      "language": "javascript",
+      "file": "solution.js",
+      "verdict": "wrong_answer",
+      "runtime": "0 ms",
+      "memory": "54.8 MB",
+      "testcases": {
+        "passed": 0,
+        "total": 2
+      },
+      "failure": {
+        "input": "2",
+        "expected": "2",
+        "actual": "undefined"
+      }
     }
   ]
 }
