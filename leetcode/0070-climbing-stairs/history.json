@@ -86,6 +86,25 @@
         "expected": "2",
         "actual": "undefined"
       }
+    },
+    {
+      "id": "bbf43855-5a8d-418b-a285-32ba3d8fe14b",
+      "type": "run",
+      "timestamp": "2026-12-05T23:54:11.148Z",
+      "language": "javascript",
+      "file": "solution.js",
+      "verdict": "wrong_answer",
+      "runtime": "0 ms",
+      "memory": "55.4 MB",
+      "testcases": {
+        "passed": 0,
+        "total": 2
+      },
+      "failure": {
+        "input": "2",
+        "expected": "2",
+        "actual": "undefined"
+      }
     }
   ]
 }
