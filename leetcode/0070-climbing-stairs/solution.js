@@ -6,4 +6,4 @@ var climbStairs = function(n) {
     
 };
 
-// js 12
+// js 123
